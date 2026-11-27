@@ -5,13 +5,18 @@
   </picture>
 </p>
 
-# Closing the Feedback Loop — Supplementary Material
+<p align="center">Prompts, settings and survey from a 14-week deployment of LLM-driven assessment</p>
 
-Supplementary material for:
+<p align="center">
+  <a href="https://doi.org/10.1145/3857222.3860204">Paper</a> ·
+  <a href="#citation">Citation</a>
+</p>
 
-> Jonathan Fürst, Gerome Laurin Meyer, Yi Zhang, and Philip Breuer. 2027.
-> *Closing the Feedback Loop: Lessons from a 14-Week Deployment of LLM-Driven Assessment.*
-> In Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.1 (SIGCSE TS 2027).
+This repository contains the supplementary material for our paper:
+
+> **Closing the Feedback Loop: Lessons from a 14-Week Deployment of LLM-Driven Assessment**<br>
+> Jonathan Fürst, Gerome Laurin Meyer, Yi Zhang, Philip Breuer<br>
+> *Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.1 (SIGCSE TS 2027)*
 
 The material documents the system deployed in a 14-week undergraduate database course (autumn semester 2025/26).
 
@@ -41,6 +46,35 @@ Prompts are reproduced verbatim from the deployed application. Template variable
 
 Student answers, gradings, expert annotations, and generated questions are not part of this release.
 
+## Citation
+
+If this repository is useful for your work, we would appreciate it if you cited our paper:
+
+```bibtex
+@inproceedings{fuerst2027closing,
+  author    = {F{\"u}rst, Jonathan and Meyer, Gerome Laurin and Zhang, Yi and Breuer, Philip},
+  title     = {Closing the Feedback Loop: Lessons from a 14-Week Deployment of LLM-Driven Assessment},
+  booktitle = {Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.1},
+  series    = {SIGCSE TS 2027},
+  year      = {2027},
+  month     = feb,
+  location  = {Sacramento, CA, USA},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  isbn      = {979-8-4007-3075-7},
+  doi       = {10.1145/3857222.3860204},
+  url       = {https://doi.org/10.1145/3857222.3860204},
+  numpages  = {7}
+}
+```
+
+ACM reference format:
+
+> Jonathan Fürst, Gerome Laurin Meyer, Yi Zhang, and Philip Breuer. 2027. Closing the Feedback Loop: Lessons from a
+> 14-Week Deployment of LLM-Driven Assessment. In *Proceedings of the 58th ACM Technical Symposium on Computer Science
+> Education V.1 (SIGCSE TS 2027), February 17–20, 2027, Sacramento, CA, USA.* ACM, New York, NY, USA, 7 pages.
+> https://doi.org/10.1145/3857222.3860204
+
 ## Contact
 
-Jonathan Fürst — jonathan.fuerst@zhaw.ch
+Jonathan Fürst, jonathan.fuerst@zhaw.ch
