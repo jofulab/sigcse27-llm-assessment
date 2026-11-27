@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/feedbackloop-logo-dark.svg">
+    <img src="docs/assets/feedbackloop-logo.svg" alt="Closing the Feedback Loop" width="420">
+  </picture>
+</p>
+
 # Closing the Feedback Loop — Supplementary Material
 
 Supplementary material for:
